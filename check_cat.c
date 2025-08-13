@@ -1,8 +1,8 @@
 #include <stdio.h>
 #include <math.h>
 
-void solver_2(void){
-    double a, b, c;
+void equation_solver(){
+    double a = 0, b = 0, c = 0;
     printf("Введите коэффиценты a, b, c уравнения вида a*x^2+b*x+c=0, (a, b, c) = ");
     scanf("%lf %lf %lf", &a, &b, &c);
     double D = (b * b) - (4 * a * c);
@@ -32,13 +32,7 @@ void solver_2(void){
 
 int main(){
 
-    int n;/*будующая степень уравнения*/
-    printf("Введите степень вашего уравнения: ");
-    scanf("%d", &n);
-
-    if (n == 2){
-        solver_2();
-    }
+    equation_solver();
 
     return 1;
 }
